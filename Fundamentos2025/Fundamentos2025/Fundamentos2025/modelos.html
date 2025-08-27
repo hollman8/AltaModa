@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="imagen/favicon.png" type="image/x-icon">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Casas De Alta Costura</title>
+
+    <!-- Bootstrap y Google Fonts -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- ESTILOS PERSONALIZADOS -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: rgba(0, 0, 0, 0.8);
+    		background-image: 
+        	repeating-radial-gradient(circle at 0 0, transparent 0, rgba(0,0,0,0.8) 10px),
+        	repeating-linear-gradient(rgba(255,255,255,0.33), #ffffff)
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #111;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #FFD700 !important;
+        }
+
+        /* JUMBOTRON */
+        .jumbotron {
+            background-image: url('imagen/Nimotalai.jpg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 12px;
+            margin-top: 20px;
+            position: relative;
+            color: white;
+        }
+
+        .jumbotron .overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 12px;
+        }
+
+        .display-4 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .lead {
+            font-size: 1.2rem;
+        }
+
+        /* CARDS */
+        .modelo-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .modelo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .modelo-imagen {
+            height: 250px;
+            object-fit: cover;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+        .card-title {
+            font-weight: 700;
+        }
+
+        .btn-primary {
+            background-color: #111;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #333;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #1c1c1c;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="navbar-brand" href="#">AltaModa</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="modelos.html">Casas de Moda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accesorios.html">Tendencias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- JUMBOTRON -->
+        <div class="jumbotron mt-4">
+            <div class="overlay">
+                <h1 class="display-4">Estas son las principales casas de Moda</h1>
+                <p class="lead">Explora nuestra amplia selección</p>
+            </div>
+        </div>
+
+        <!-- TARJETAS -->
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card modelo-card">
+                    <img src="imagen/MARGIELA.jpg" class="card-img-top modelo-imagen" alt="Maison Margiela">
+                    <div class="card-body">
+                        <h5 class="card-title">Maison Margiela</h5>
+                        <p class="card-text">Desconstrucción y piezas que reinventan la moda.</p>
+                        <a href="#" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card modelo-card">
+                    <img src="imagen/VAL.jpg" class="card-img-top modelo-imagen" alt="Valentino">
+                    <div class="card-body">
+                        <h5 class="card-title">Valentino</h5>
+                        <p class="card-text">Glamour y romanticismo con vestidos de ensueño.</p>
+                        <a href="#" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card modelo-card">
+                    <img src="imagen/Sunglasses _ Giorgio Armani.jpg" class="card-img-top modelo-imagen" alt="Giorgio Armani">
+                    <div class="card-body">
+                        <h5 class="card-title">Giorgio Armani</h5>
+                        <p class="card-text">Sofisticación sobria y refinada.</p>
+                        <a href="#" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEGUNDA FILA -->
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card modelo-card">
+                    <img src="imagen/Tops.jpg" class="card-img-top modelo-imagen" alt="GOLF le FLEUR*">
+                    <div class="card-body">
+                        <h5 class="card-title">GOLF le FLEUR*</h5>
+                        <p class="card-text">Combina streetwear con una estética refinada, artística y de lujo.</p>
+                        <a href="#" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card modelo-card">
+                    <img src="imagen/Off-White Off-White Sneakers Low Vulcanized Leather - IT 37.jpg" class="card-img-top modelo-imagen" alt="Off-White">
+                    <div class="card-body">
+                        <h5 class="card-title">Off-White</h5>
+                        <p class="card-text">Streetwear elevado a alta moda.</p>
+                        <a href="#" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card modelo-card">
+                    <img src="imagen/Ralph Lauren Is Offering Daily Holiday Drops on the Polo App.jpg" class="card-img-top modelo-imagen" alt="Ralph Lauren">
+                    <div class="card-body">
+                        <h5 class="card-title">Ralph Lauren</h5>
+                        <p class="card-text">Inspiración en la vida americana y la elegancia atemporal.</p>
+                        <a href="#" class="btn btn-primary">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AltaModa. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap-4.4.1.js"></script>
+</body>
+</html>
+

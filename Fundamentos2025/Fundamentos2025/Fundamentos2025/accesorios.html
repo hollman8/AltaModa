@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="imagen/favicon.png" type="image/x-icon">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tendencias de Moda</title>
+
+    <!-- Bootstrap y Tipografía -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+			background-color: rgba(0, 0, 0, 0.8);
+    		background-image: 
+        	repeating-radial-gradient(circle at 0 0, transparent 0, rgba(0,0,0,0.8) 10px),
+        	repeating-linear-gradient(rgba(255,255,255,0.33), #ffffff)
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #111;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #FFD700 !important;
+        }
+
+        /* JUMBOTRON */
+        .jumbotron {
+            background-image: url('imagen/Nimotalai.jpg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 12px;
+            margin-top: 20px;
+            position: relative;
+            color: white;
+        }
+
+        .jumbotron .overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 12px;
+        }
+
+        .display-4 {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        .lead {
+            font-size: 1.2rem;
+        }
+
+        /* CARDS */
+        .accesorio-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .accesorio-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .accesorio-imagen {
+            height: 200px;
+            object-fit: cover;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+        .card-title {
+            font-weight: 700;
+        }
+
+        .btn-primary {
+            background-color: #111;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #333;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #1c1c1c;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="navbar-brand" href="#">AltaModa</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent1">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="modelos.html">Casas de Moda</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="accesorios.html">Tendencias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- JUMBOTRON -->
+        <div class="jumbotron mt-4">
+            <div class="overlay">
+                <h1 class="display-4">La Nueva Era de la Moda Masculina y Femenina</h1>
+                <p class="lead">Entre la elegancia relajada y la audacia contemporánea.</p>
+            </div>
+        </div>
+
+        <!-- TARJETAS -->
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card accesorio-card">
+                    <img src="imagen/BOHO.jpg" class="card-img-top accesorio-imagen" alt="Boho Revival">
+                    <div class="card-body">
+                        <h5 class="card-title">Boho Revival</h5>
+                        <p class="card-text">Encajes, volantes, sueltas, aire libre.</p>
+                        <a href="#" class="btn btn-primary">Ver Modelos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card accesorio-card">
+                    <img src="imagen/pastel.jpg" class="card-img-top accesorio-imagen" alt="Pasteles Suaves">
+                    <div class="card-body">
+                        <h5 class="card-title">Pasteles Suaves</h5>
+                        <p class="card-text">Tonos románticos como pink, pistacho, mantequilla.</p>
+                        <a href="#" class="btn btn-primary">Ver Modelos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card accesorio-card">
+                    <img src="imagen/sheer.jpg" class="card-img-top accesorio-imagen" alt="Sheer & Cut-outs">
+                    <div class="card-body">
+                        <h5 class="card-title">Sheer & Cut-outs</h5>
+                        <p class="card-text">Transparencias elegantes y recortes pensados.</p>
+                        <a href="#" class="btn btn-primary">Ver Modelos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEGUNDA FILA -->
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card accesorio-card">
+                    <img src="imagen/descargar (3).jpg" class="card-img-top accesorio-imagen" alt="Monocromía Coordinada">
+                    <div class="card-body">
+                        <h5 class="card-title">Monocromía Coordinada</h5>
+                        <p class="card-text">Looks completos en tonos similares que irradian sofisticación.</p>
+                        <a href="#" class="btn btn-primary">Ver Modelos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card accesorio-card">
+                    <img src="imagen/OVERSIZED.jpg" class="card-img-top accesorio-imagen" alt="Tailoring Oversized">
+                    <div class="card-body">
+                        <h5 class="card-title">Tailoring Oversized</h5>
+                        <p class="card-text">Siluetas relajadas y desestructuradas.</p>
+                        <a href="#" class="btn btn-primary">Ver Modelos</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card accesorio-card">
+                    <img src="imagen/descargar (4).jpg" class="card-img-top accesorio-imagen" alt="Utility / Workwear">
+                    <div class="card-body">
+                        <h5 class="card-title">Utility / Workwear</h5>
+                        <p class="card-text">Prendas prácticas y funcionales con diseño urbano.</p>
+                        <a href="#" class="btn btn-primary">Ver Modelos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AltaModa. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap-4.4.1.js"></script>
+</body>
+</html>
